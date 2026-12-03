@@ -1,0 +1,19 @@
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: web-44
+  labels:
+    app: web
+spec:
+  containers:
+  - name: web
+    image: lab5-44:1.0
+    imagePullPolicy: IfNotPresent
+    ports:
+    - containerPort: 5000
+    env:
+    - name: STUDENT
+      value: "Zhasulanuly"
+    - name: VARIANT
+      value: "44"
